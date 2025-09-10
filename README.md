@@ -1,0 +1,1 @@
+# waypoint-contracts-algorand
