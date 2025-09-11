@@ -7,6 +7,7 @@ import {
   contract,
   Contract,
   GlobalState,
+  itxn,
   op,
   uint64,
 } from "@algorandfoundation/algorand-typescript";
@@ -93,4 +94,22 @@ export class WaypointRouter extends Contract {
     this.admin_account.value = new_admin;
     this.last_updated.value = op.Global.latestTimestamp;
   }
+
+  private createAccessNFT(escrow_address: Account): uint64 {
+    const nftCreationResult = itxn
+      .assetConfig({
+        assetName: "Waypoint Access NFT",
+        unitName: "WAYPTNFT",
+        total: 1,
+        decimals: 0,
+        defaultFrozen: false,
+        manager: op.Txn.sender,
+        reserve: op.Txn.sender,
+        metadataHash: escrow_address.bytes,
+      })
+      .submit();
+    assert(nftCreationResult.configAsset, "NFT creation failed");
+    return nftCreationResult.configAsset.id;
+  }
+
 }
