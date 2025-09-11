@@ -1,0 +1,1011 @@
+{
+  "version": 3,
+  "sources": [
+    "/Users/kierannelson/Development/waypoint-contracts-algorand/waypoint/projects/waypoint/smart_contracts/waypoint_router/waypoint_router.algo.ts"
+  ],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAcA;;AAAA;;;AAAA;;;;;;;;;;;;;;;;;AAAA;;;AAAA;;;;;;;;AAAA;;AAoCG;;AAAA;AAAA;AAAA;;AAAA;AApCH;;;AAAA;AAAA;;;AAAA;AAAA;;;AAAA;AAAA;;;AAAA;AAoCG;;;AAAA;;AAlBA;;AAAA;AAAA;AAAA;;AAAA;AAlBH;;;AAAA;AAAA;;AAAA;;;AAAA;AAAA;;;AAAA;AAAA;;;AAAA;AAAA;;;AAAA;AAAA;;;AAAA;AAkBG;;;AAAA;;AALA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAbH;;;AAAA;AAAA;;AAaG;;;AAAA;;AAAD;;;AAXA;AAaE;;AAAA;;AAGF;;;AAfA;;;;;;;;;;;;;;;;;;AAwBE;;AAAA;AAvBF;AAwBE;;AAAA;AAvBF;AAwBE;;AAAA;AAvBF;AAwBE;;AAAA;AAvBF;;AAwBE;;AAAA;AAvBF;;;;;;;;;;;;;;;;;;AAwBE;;AAAA;AAvBF;;;;;;;;;;;;;;;;AAwB8B;AAA5B;AAtBF;;AAuBsC;;AAApC;;AAEF;;;AAEgB;;AApChB;AAAA;AAAA;AAAA;AAoCS;AAAP;AAlCF;AAmCE;;AAAA;AAlCF;AAmCE;;AAAA;AAlCF;AAmCE;;AAAA;AAlCF;;AAmCE;;AAAA;AA/BF;;AAgCsC;;AAApC;",
+  "op_pc_offset": 0,
+  "pc_events": {
+    "1": {
+      "subroutine": "@algorandfoundation/algorand-typescript/arc4/index.d.ts::Contract.approvalProgram",
+      "params": {},
+      "block": "main",
+      "stack_in": [],
+      "op": "intcblock 0 1"
+    },
+    "5": {
+      "op": "bytecblock \"admin_account\" \"fee_bps\" \"creation_fee_algos\" \"min_duration\" \"max_duration\" \"last_updated\""
+    },
+    "87": {
+      "op": "txn NumAppArgs",
+      "defined_out": [
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "tmp%0#1"
+      ]
+    },
+    "89": {
+      "op": "bz main_after_if_else@9",
+      "stack_out": []
+    },
+    "92": {
+      "op": "pushbytess 0xda53fefe 0x2626198d 0xf3b2b70c // method \"createApplication(account)void\", method \"initApplication(account,uint64,uint64,uint64,uint64,uint64)void\", method \"updateParams(uint64,uint64,uint64,uint64)void\"",
+      "defined_out": [
+        "Method(createApplication(account)void)",
+        "Method(initApplication(account,uint64,uint64,uint64,uint64,uint64)void)",
+        "Method(updateParams(uint64,uint64,uint64,uint64)void)"
+      ],
+      "stack_out": [
+        "Method(createApplication(account)void)",
+        "Method(initApplication(account,uint64,uint64,uint64,uint64,uint64)void)",
+        "Method(updateParams(uint64,uint64,uint64,uint64)void)"
+      ]
+    },
+    "109": {
+      "op": "txna ApplicationArgs 0",
+      "defined_out": [
+        "Method(createApplication(account)void)",
+        "Method(initApplication(account,uint64,uint64,uint64,uint64,uint64)void)",
+        "Method(updateParams(uint64,uint64,uint64,uint64)void)",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "Method(createApplication(account)void)",
+        "Method(initApplication(account,uint64,uint64,uint64,uint64,uint64)void)",
+        "Method(updateParams(uint64,uint64,uint64,uint64)void)",
+        "tmp%2#0"
+      ]
+    },
+    "112": {
+      "op": "match main_createApplication_route@3 main_initApplication_route@4 main_updateParams_route@5",
+      "stack_out": []
+    },
+    "120": {
+      "block": "main_after_if_else@9",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "121": {
+      "op": "return",
+      "stack_out": []
+    },
+    "122": {
+      "block": "main_updateParams_route@5",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%20#0"
+      ],
+      "stack_out": [
+        "tmp%20#0"
+      ]
+    },
+    "124": {
+      "op": "!",
+      "defined_out": [
+        "tmp%21#0"
+      ],
+      "stack_out": [
+        "tmp%21#0"
+      ]
+    },
+    "125": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "126": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%22#0"
+      ],
+      "stack_out": [
+        "tmp%22#0"
+      ]
+    },
+    "128": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": []
+    },
+    "129": {
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "reinterpret_bytes[8]%5#0"
+      ],
+      "stack_out": [
+        "reinterpret_bytes[8]%5#0"
+      ]
+    },
+    "132": {
+      "op": "btoi",
+      "defined_out": [
+        "tmp%24#0"
+      ],
+      "stack_out": [
+        "tmp%24#0"
+      ]
+    },
+    "133": {
+      "op": "txna ApplicationArgs 2",
+      "defined_out": [
+        "reinterpret_bytes[8]%6#0",
+        "tmp%24#0"
+      ],
+      "stack_out": [
+        "tmp%24#0",
+        "reinterpret_bytes[8]%6#0"
+      ]
+    },
+    "136": {
+      "op": "btoi",
+      "defined_out": [
+        "tmp%24#0",
+        "tmp%25#0"
+      ],
+      "stack_out": [
+        "tmp%24#0",
+        "tmp%25#0"
+      ]
+    },
+    "137": {
+      "op": "txna ApplicationArgs 3",
+      "defined_out": [
+        "reinterpret_bytes[8]%7#0",
+        "tmp%24#0",
+        "tmp%25#0"
+      ],
+      "stack_out": [
+        "tmp%24#0",
+        "tmp%25#0",
+        "reinterpret_bytes[8]%7#0"
+      ]
+    },
+    "140": {
+      "op": "btoi",
+      "defined_out": [
+        "tmp%24#0",
+        "tmp%25#0",
+        "tmp%26#0"
+      ],
+      "stack_out": [
+        "tmp%24#0",
+        "tmp%25#0",
+        "tmp%26#0"
+      ]
+    },
+    "141": {
+      "op": "txna ApplicationArgs 4",
+      "defined_out": [
+        "reinterpret_bytes[8]%8#0",
+        "tmp%24#0",
+        "tmp%25#0",
+        "tmp%26#0"
+      ],
+      "stack_out": [
+        "tmp%24#0",
+        "tmp%25#0",
+        "tmp%26#0",
+        "reinterpret_bytes[8]%8#0"
+      ]
+    },
+    "144": {
+      "op": "btoi",
+      "defined_out": [
+        "tmp%24#0",
+        "tmp%25#0",
+        "tmp%26#0",
+        "tmp%27#0"
+      ],
+      "stack_out": [
+        "tmp%24#0",
+        "tmp%25#0",
+        "tmp%26#0",
+        "tmp%27#0"
+      ]
+    },
+    "145": {
+      "callsub": "smart_contracts/waypoint_router/waypoint_router.algo.ts::WaypointRouter.updateParams",
+      "op": "callsub updateParams",
+      "stack_out": []
+    },
+    "148": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "149": {
+      "op": "return",
+      "stack_out": []
+    },
+    "150": {
+      "block": "main_initApplication_route@4",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%9#0"
+      ]
+    },
+    "152": {
+      "op": "!",
+      "defined_out": [
+        "tmp%10#0"
+      ],
+      "stack_out": [
+        "tmp%10#0"
+      ]
+    },
+    "153": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "154": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%11#0"
+      ],
+      "stack_out": [
+        "tmp%11#0"
+      ]
+    },
+    "156": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": []
+    },
+    "157": {
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "reinterpret_bytes[1]%1#0"
+      ],
+      "stack_out": [
+        "reinterpret_bytes[1]%1#0"
+      ]
+    },
+    "160": {
+      "op": "btoi",
+      "defined_out": [
+        "tmp%13#0"
+      ],
+      "stack_out": [
+        "tmp%13#0"
+      ]
+    },
+    "161": {
+      "op": "txnas Accounts",
+      "defined_out": [
+        "tmp%14#0"
+      ],
+      "stack_out": [
+        "tmp%14#0"
+      ]
+    },
+    "163": {
+      "op": "txna ApplicationArgs 2",
+      "defined_out": [
+        "reinterpret_bytes[8]%0#0",
+        "tmp%14#0"
+      ],
+      "stack_out": [
+        "tmp%14#0",
+        "reinterpret_bytes[8]%0#0"
+      ]
+    },
+    "166": {
+      "op": "btoi",
+      "defined_out": [
+        "tmp%14#0",
+        "tmp%15#0"
+      ],
+      "stack_out": [
+        "tmp%14#0",
+        "tmp%15#0"
+      ]
+    },
+    "167": {
+      "op": "txna ApplicationArgs 3",
+      "defined_out": [
+        "reinterpret_bytes[8]%1#0",
+        "tmp%14#0",
+        "tmp%15#0"
+      ],
+      "stack_out": [
+        "tmp%14#0",
+        "tmp%15#0",
+        "reinterpret_bytes[8]%1#0"
+      ]
+    },
+    "170": {
+      "op": "btoi",
+      "defined_out": [
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0"
+      ],
+      "stack_out": [
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0"
+      ]
+    },
+    "171": {
+      "op": "txna ApplicationArgs 4",
+      "defined_out": [
+        "reinterpret_bytes[8]%2#0",
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0"
+      ],
+      "stack_out": [
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0",
+        "reinterpret_bytes[8]%2#0"
+      ]
+    },
+    "174": {
+      "op": "btoi",
+      "defined_out": [
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0",
+        "tmp%17#0"
+      ],
+      "stack_out": [
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0",
+        "tmp%17#0"
+      ]
+    },
+    "175": {
+      "op": "txna ApplicationArgs 5",
+      "defined_out": [
+        "reinterpret_bytes[8]%3#0",
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0",
+        "tmp%17#0"
+      ],
+      "stack_out": [
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0",
+        "tmp%17#0",
+        "reinterpret_bytes[8]%3#0"
+      ]
+    },
+    "178": {
+      "op": "btoi",
+      "defined_out": [
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0",
+        "tmp%17#0",
+        "tmp%18#0"
+      ],
+      "stack_out": [
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0",
+        "tmp%17#0",
+        "tmp%18#0"
+      ]
+    },
+    "179": {
+      "op": "txna ApplicationArgs 6",
+      "defined_out": [
+        "reinterpret_bytes[8]%4#0",
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0",
+        "tmp%17#0",
+        "tmp%18#0"
+      ],
+      "stack_out": [
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0",
+        "tmp%17#0",
+        "tmp%18#0",
+        "reinterpret_bytes[8]%4#0"
+      ]
+    },
+    "182": {
+      "op": "btoi",
+      "defined_out": [
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0",
+        "tmp%17#0",
+        "tmp%18#0",
+        "tmp%19#0"
+      ],
+      "stack_out": [
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0",
+        "tmp%17#0",
+        "tmp%18#0",
+        "tmp%19#0"
+      ]
+    },
+    "183": {
+      "callsub": "smart_contracts/waypoint_router/waypoint_router.algo.ts::WaypointRouter.initApplication",
+      "op": "callsub initApplication",
+      "stack_out": []
+    },
+    "186": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "187": {
+      "op": "return",
+      "stack_out": []
+    },
+    "188": {
+      "block": "main_createApplication_route@3",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0"
+      ]
+    },
+    "190": {
+      "op": "!",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%4#0"
+      ]
+    },
+    "191": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "192": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "tmp%5#0"
+      ]
+    },
+    "194": {
+      "op": "!",
+      "defined_out": [
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%6#0"
+      ]
+    },
+    "195": {
+      "error": "can only call when creating",
+      "op": "assert // can only call when creating",
+      "stack_out": []
+    },
+    "196": {
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "reinterpret_bytes[1]%0#0"
+      ],
+      "stack_out": [
+        "reinterpret_bytes[1]%0#0"
+      ]
+    },
+    "199": {
+      "op": "btoi",
+      "defined_out": [
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "tmp%7#0"
+      ]
+    },
+    "200": {
+      "op": "txnas Accounts",
+      "defined_out": [
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "tmp%8#0"
+      ]
+    },
+    "202": {
+      "callsub": "smart_contracts/waypoint_router/waypoint_router.algo.ts::WaypointRouter.createApplication",
+      "op": "callsub createApplication",
+      "stack_out": []
+    },
+    "205": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "206": {
+      "op": "return",
+      "stack_out": []
+    },
+    "207": {
+      "subroutine": "smart_contracts/waypoint_router/waypoint_router.algo.ts::WaypointRouter.createApplication",
+      "params": {
+        "admin#0": "bytes"
+      },
+      "block": "createApplication",
+      "stack_in": [],
+      "op": "proto 1 0"
+    },
+    "210": {
+      "op": "bytec_0 // \"admin_account\"",
+      "defined_out": [
+        "\"admin_account\""
+      ],
+      "stack_out": [
+        "\"admin_account\""
+      ]
+    },
+    "211": {
+      "op": "frame_dig -1",
+      "defined_out": [
+        "\"admin_account\"",
+        "admin#0 (copy)"
+      ],
+      "stack_out": [
+        "\"admin_account\"",
+        "admin#0 (copy)"
+      ]
+    },
+    "213": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "214": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "215": {
+      "subroutine": "smart_contracts/waypoint_router/waypoint_router.algo.ts::WaypointRouter.initApplication",
+      "params": {
+        "treasury_account#0": "bytes",
+        "fee_bps#0": "uint64",
+        "creation_fee_algos#0": "uint64",
+        "min_duration#0": "uint64",
+        "max_duration#0": "uint64",
+        "contract_version#0": "uint64"
+      },
+      "block": "initApplication",
+      "stack_in": [],
+      "op": "proto 6 0"
+    },
+    "218": {
+      "op": "pushbytes \"treasury_account\"",
+      "defined_out": [
+        "\"treasury_account\""
+      ],
+      "stack_out": [
+        "\"treasury_account\""
+      ]
+    },
+    "236": {
+      "op": "frame_dig -6",
+      "defined_out": [
+        "\"treasury_account\"",
+        "treasury_account#0 (copy)"
+      ],
+      "stack_out": [
+        "\"treasury_account\"",
+        "treasury_account#0 (copy)"
+      ]
+    },
+    "238": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "239": {
+      "op": "bytec_1 // \"fee_bps\"",
+      "defined_out": [
+        "\"fee_bps\""
+      ],
+      "stack_out": [
+        "\"fee_bps\""
+      ]
+    },
+    "240": {
+      "op": "frame_dig -5",
+      "defined_out": [
+        "\"fee_bps\"",
+        "fee_bps#0 (copy)"
+      ],
+      "stack_out": [
+        "\"fee_bps\"",
+        "fee_bps#0 (copy)"
+      ]
+    },
+    "242": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "243": {
+      "op": "bytec_2 // \"creation_fee_algos\"",
+      "defined_out": [
+        "\"creation_fee_algos\""
+      ],
+      "stack_out": [
+        "\"creation_fee_algos\""
+      ]
+    },
+    "244": {
+      "op": "frame_dig -4",
+      "defined_out": [
+        "\"creation_fee_algos\"",
+        "creation_fee_algos#0 (copy)"
+      ],
+      "stack_out": [
+        "\"creation_fee_algos\"",
+        "creation_fee_algos#0 (copy)"
+      ]
+    },
+    "246": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "247": {
+      "op": "bytec_3 // \"min_duration\"",
+      "defined_out": [
+        "\"min_duration\""
+      ],
+      "stack_out": [
+        "\"min_duration\""
+      ]
+    },
+    "248": {
+      "op": "frame_dig -3",
+      "defined_out": [
+        "\"min_duration\"",
+        "min_duration#0 (copy)"
+      ],
+      "stack_out": [
+        "\"min_duration\"",
+        "min_duration#0 (copy)"
+      ]
+    },
+    "250": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "251": {
+      "op": "bytec 4 // \"max_duration\"",
+      "defined_out": [
+        "\"max_duration\""
+      ],
+      "stack_out": [
+        "\"max_duration\""
+      ]
+    },
+    "253": {
+      "op": "frame_dig -2",
+      "defined_out": [
+        "\"max_duration\"",
+        "max_duration#0 (copy)"
+      ],
+      "stack_out": [
+        "\"max_duration\"",
+        "max_duration#0 (copy)"
+      ]
+    },
+    "255": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "256": {
+      "op": "pushbytes \"contract_version\"",
+      "defined_out": [
+        "\"contract_version\""
+      ],
+      "stack_out": [
+        "\"contract_version\""
+      ]
+    },
+    "274": {
+      "op": "frame_dig -1",
+      "defined_out": [
+        "\"contract_version\"",
+        "contract_version#0 (copy)"
+      ],
+      "stack_out": [
+        "\"contract_version\"",
+        "contract_version#0 (copy)"
+      ]
+    },
+    "276": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "277": {
+      "op": "pushbytes \"routes_created\"",
+      "defined_out": [
+        "\"routes_created\""
+      ],
+      "stack_out": [
+        "\"routes_created\""
+      ]
+    },
+    "293": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "\"routes_created\"",
+        "0"
+      ],
+      "stack_out": [
+        "\"routes_created\"",
+        "0"
+      ]
+    },
+    "294": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "295": {
+      "op": "bytec 5 // \"last_updated\"",
+      "defined_out": [
+        "\"last_updated\""
+      ],
+      "stack_out": [
+        "\"last_updated\""
+      ]
+    },
+    "297": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "\"last_updated\"",
+        "new_state_value%0#0"
+      ],
+      "stack_out": [
+        "\"last_updated\"",
+        "new_state_value%0#0"
+      ]
+    },
+    "299": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "300": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "301": {
+      "subroutine": "smart_contracts/waypoint_router/waypoint_router.algo.ts::WaypointRouter.updateParams",
+      "params": {
+        "fee_bps#0": "uint64",
+        "creation_fee_algos#0": "uint64",
+        "min_duration#0": "uint64",
+        "max_duration#0": "uint64"
+      },
+      "block": "updateParams",
+      "stack_in": [],
+      "op": "proto 4 0"
+    },
+    "304": {
+      "op": "txn Sender",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "306": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "0"
+      ]
+    },
+    "307": {
+      "op": "bytec_0 // \"admin_account\"",
+      "defined_out": [
+        "\"admin_account\"",
+        "0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "0",
+        "\"admin_account\""
+      ]
+    },
+    "308": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "309": {
+      "error": "check GlobalState exists",
+      "op": "assert // check GlobalState exists",
+      "stack_out": [
+        "tmp%0#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "310": {
+      "op": "==",
+      "defined_out": [
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0"
+      ]
+    },
+    "311": {
+      "error": "Only admin can update params",
+      "op": "assert // Only admin can update params",
+      "stack_out": []
+    },
+    "312": {
+      "op": "bytec_1 // \"fee_bps\"",
+      "defined_out": [
+        "\"fee_bps\""
+      ],
+      "stack_out": [
+        "\"fee_bps\""
+      ]
+    },
+    "313": {
+      "op": "frame_dig -4",
+      "defined_out": [
+        "\"fee_bps\"",
+        "fee_bps#0 (copy)"
+      ],
+      "stack_out": [
+        "\"fee_bps\"",
+        "fee_bps#0 (copy)"
+      ]
+    },
+    "315": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "316": {
+      "op": "bytec_2 // \"creation_fee_algos\"",
+      "defined_out": [
+        "\"creation_fee_algos\""
+      ],
+      "stack_out": [
+        "\"creation_fee_algos\""
+      ]
+    },
+    "317": {
+      "op": "frame_dig -3",
+      "defined_out": [
+        "\"creation_fee_algos\"",
+        "creation_fee_algos#0 (copy)"
+      ],
+      "stack_out": [
+        "\"creation_fee_algos\"",
+        "creation_fee_algos#0 (copy)"
+      ]
+    },
+    "319": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "320": {
+      "op": "bytec_3 // \"min_duration\"",
+      "defined_out": [
+        "\"min_duration\""
+      ],
+      "stack_out": [
+        "\"min_duration\""
+      ]
+    },
+    "321": {
+      "op": "frame_dig -2",
+      "defined_out": [
+        "\"min_duration\"",
+        "min_duration#0 (copy)"
+      ],
+      "stack_out": [
+        "\"min_duration\"",
+        "min_duration#0 (copy)"
+      ]
+    },
+    "323": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "324": {
+      "op": "bytec 4 // \"max_duration\"",
+      "defined_out": [
+        "\"max_duration\""
+      ],
+      "stack_out": [
+        "\"max_duration\""
+      ]
+    },
+    "326": {
+      "op": "frame_dig -1",
+      "defined_out": [
+        "\"max_duration\"",
+        "max_duration#0 (copy)"
+      ],
+      "stack_out": [
+        "\"max_duration\"",
+        "max_duration#0 (copy)"
+      ]
+    },
+    "328": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "329": {
+      "op": "bytec 5 // \"last_updated\"",
+      "defined_out": [
+        "\"last_updated\""
+      ],
+      "stack_out": [
+        "\"last_updated\""
+      ]
+    },
+    "331": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "\"last_updated\"",
+        "new_state_value%0#0"
+      ],
+      "stack_out": [
+        "\"last_updated\"",
+        "new_state_value%0#0"
+      ]
+    },
+    "333": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "334": {
+      "retsub": true,
+      "op": "retsub"
+    }
+  }
+}
